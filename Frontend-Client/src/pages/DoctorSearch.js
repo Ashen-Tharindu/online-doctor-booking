@@ -140,7 +140,7 @@ const DoctorSearch = () => {
                   <div className="flex items-center justify-between">
                     <div>
                       <span className="text-2xl font-bold text-gray-900">
-                        ${doctor.consultation_fee}
+                        Rs. {doctor.consultation_fee}
                       </span>
                       <span className="text-gray-600 text-sm ml-1">per consultation</span>
                     </div>

@@ -211,7 +211,7 @@ const Register = () => {
 
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-2">
-                  Consultation Fee ($)
+                  Consultation Fee (Rs. )
                 </label>
                 <input
                   type="number"
@@ -220,7 +220,7 @@ const Register = () => {
                     required: 'Consultation fee is required',
                     min: {
                       value: 1,
-                      message: 'Fee must be at least $1'
+                      message: 'Fee must be at least Rs. 1'
                     }
                   })}
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"

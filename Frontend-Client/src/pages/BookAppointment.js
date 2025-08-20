@@ -110,7 +110,7 @@ const BookAppointment = () => {
                   {doctor?.experience_years} years experience
                 </span>
                 <span className="ml-4 text-2xl font-bold">
-                  ${doctor?.consultation_fee}
+                  Rs. {doctor?.consultation_fee}
                 </span>
               </div>
             </div>
@@ -256,7 +256,7 @@ const BookAppointment = () => {
                   </div>
                   <div className="flex justify-between">
                     <span>Consultation Fee:</span>
-                    <span className="font-medium text-lg">${doctor?.consultation_fee}</span>
+                    <span className="font-medium text-lg">Rs. {doctor?.consultation_fee}</span>
                   </div>
                 </div>
               </div>
